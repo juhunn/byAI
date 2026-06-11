@@ -1,0 +1,6 @@
+{
+  "name": "Alarm & Reminder",
+  "description": "A beautiful, smart Midnight Glow styled Alarm and Notification manager with scheduling and local persistent reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
